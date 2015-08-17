@@ -16,6 +16,6 @@ No final, o Balance irá informar o balancete atual do sistema, calculando os va
 
 ```
 Banco = 1500
-Caixa =  500
+Caixa =  490
 Lucro = 1990
 ```
