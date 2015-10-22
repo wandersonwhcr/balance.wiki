@@ -41,3 +41,31 @@ As contas são diferenciadas por dois tipos: contas de `Ativo` e contas de `Pass
 No Balance, podemos também classificar uma conta como de agrupamento, onde os seus valores armazenados são somados e considerados como conta única. Caso o valor resultante do somatório das contas de agrupamento é positivo ou nulo, temos `Lucro`. Ao contrário, caso o valor resultante seja negativo, temos um `Prejuízo`.
 
 No exemplo anterior, as contas `Banco` e `Caixa` são do tipo `Ativo` e as contas `Receitas` e `Despesas` são classificadas como `Passivo`. Ainda, as contas `Receitas` e `Despesas` são de agrupamento, não sendo apresentadas no balanço total, pois seus valores são somados e considerados como `Lucro` ou `Prejuízo`.
+
+## Lançamentos
+
+Um lançamento representa uma movimentação de valores balanceada entre contas utilizando várias entradas. Relacionando uma data e hora, podemos utilizar as contas cadastradas no sistema para deslocar valores entre as diferentes contas disponíveis no Balance. O somatório da entrada dos valores deve ser sempre igual a zero.
+
+Uma entrada de lançamento deve possuir uma conta e um tipo relacionado. Os tipos de entrada de lançamento podem ser `Crédito` ou `Débito`. Para contas do tipo `Ativo`, uma entrada de lançamento a `Crédito` considera o valor relacionado como negativo e uma entrada a `Débito` considera o valor como positivo. Já nas contas do tipo `Passivo`, uma entrada de lançamento a `Crédito` considera o valor relacionado como positivo e uma entrada a `Débito` considera o valor como negativo.
+
+```
+|         | Ativo    | Passivo  |
+| Crédito | Negativo | Positivo |
+| Débito  | Positivo | Negativo |
+```
+
+Conforme exemplo anterior, o lançamento que efetuou a movimentação de valores entre as contas `Banco` e `Caixa` deve possuir duas entradas. A primeira entrada é do tipo `Crédito` na conta `Banco` com o valor de 500 unidades monetárias e a segunda entrada é do tipo `Débito` na conta `Caixa` com o valor de 500 unidades monetárias. Como a conta `Banco` é do tipo `Ativo`, uma entrada de lançamento do tipo `Crédito` irá tornar o valor negativo, portanto subtraindo o valor da conta. A conta `Caixa` é do tipo `Ativo`, portanto, uma entrada de lançamento do tipo `Débito` irá tornar o valor positivo, adicionando assim o valor à conta.
+
+```
+| Banco | (Ativo - Crédito) | -500 |
+| Caixa | (Ativo - Débito)  | +500 |
+```
+
+O segundo lançamento do exemplo anterior, utiliza movimentação de valores entre as contas `Caixa` e `Despesas`. Respeitando as mesmas regras anteriores, teremos as seguintes entradas.
+
+```
+| Caixa    | (Ativo - Crédito)  | -10 |
+| Despesas | (Passivo - Débito) | +10 |
+```
+
+Um lançamento pode conter duas ou mais entradas de lançamento e o somatório de seus valores, considerando as regras citadas, deve ser sempre igual a zero. O Balance informa que houve um erro de balanceamento de valores no lançamento caso o valor resultante do somatório não seja igual a zero.
