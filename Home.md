@@ -31,3 +31,13 @@ Lucro = 1990
 ```
 
 No final, o Balance irá informar o balancete atual do sistema, calculando os valores armazenados nas contas cadastradas. Como as contas `Receitas` e `Despesas` são consideradas como agrupamentos, elas serão utilizadas para cálculo de lucros ou prejuízos, conforme exemplo anterior.
+
+## Contas
+
+Uma conta é um armazenador utilizado pelos lançamentos que pode receber uma adição ou subtração de valores.
+
+As contas são diferenciadas por dois tipos: contas de `Ativo` e contas de `Passivo`. Uma conta de `Ativo` é aquela que podemos adicionar ou remover valores monetários a qualquer momento, sem impedimento de terceiros, contrariando uma conta de `Passivo`. Uma conta de Caixa, Banco ou Imóveis são considerados contas de `Ativo`. Já uma conta de Cartão de Crédito, Empréstimos ou Faculdade são classificadas como contas de `Passivo`.
+
+No Balance, podemos também classificar uma conta como de agrupamento, onde os seus valores armazenados são somados e considerados como conta única. Caso o valor resultante do somatório das contas de agrupamento é positivo ou nulo, temos `Lucro`. Ao contrário, caso o valor resultante seja negativo, temos um `Prejuízo`.
+
+No exemplo anterior, as contas `Banco` e `Caixa` são do tipo `Ativo` e as contas `Receitas` e `Despesas` são classificadas como `Passivo`. Ainda, as contas `Receitas` e `Despesas` são de agrupamento, não sendo apresentadas no balanço total, pois seus valores são somados e considerados como `Lucro` ou `Prejuízo`.
