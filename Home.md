@@ -69,3 +69,11 @@ O segundo lançamento do exemplo anterior, utiliza movimentação de valores ent
 ```
 
 Um lançamento pode conter duas ou mais entradas de lançamento e o somatório de seus valores, considerando as regras citadas, deve ser sempre igual a zero. O Balance informa que houve um erro de balanceamento de valores no lançamento caso o valor resultante do somatório não seja igual a zero.
+
+Por exemplo, podemos possuir uma conta do tipo `Passivo` chamada de `Cartão de Crédito` que está com seu saldo de `-100`. Portanto, estamos devendo este valor para a conta. Digamos que estamos efetuando o pagamento com 1 dia de atraso e a multa será de `10` unidades monetárias. O exemplo abaixo exemplifica as entradas do lançamento a ser incluso no Balance.
+
+```
+| Banco             | (Ativo - Crédito)   | -110 |
+| Cartão de Crédito | (Passivo - Débito)  | +100 |
+| Despesas          | (Passivo - Débito)  |  +10 |
+```
